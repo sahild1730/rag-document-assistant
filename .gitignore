@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+
+# HuggingFace model cache
+.cache/
+~/.cache/
+
+# Uploaded documents (user data — not committed)
+data/uploaded_docs/*.pdf
+data/uploaded_docs/*.PDF
+
+# FAISS index (rebuilt on first run)
+vectorstore/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
